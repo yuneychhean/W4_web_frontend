@@ -1,0 +1,19 @@
++ About tag
+- HTML Standard HTML tags like <div> 
+- JSX look like HTML but rendered wuth JavaScript
++ Attribute name 
+- HTML Used HTML attribute names 
+- JSX used JavaScript-stlye attribute names
+exmaple
+
+HTML
+<label for="name">Name</label>
+<input type="text" id="name" />
+<div style="color: red; font-size: 16px;"></div>
+
+JSX
+<label htmlFor="name">Name</label>
+<input type="text" id="name" />
+{ condition ? <p>True</p> : <p>False</p>}
+
+
